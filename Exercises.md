@@ -1,9 +1,12 @@
 1. Preparation
+
 1.1 Get board and sensors
 Host instructor will hand you a kit containing all the parts, check the list of contents. The Wio Node device box should have a "device name" on it, for example, dev-803. (Note: in the video, we used serial number D2D117, we changed it to dev-[Seq#] format, so it is easier to find device).
+
 1.2 Download Wio App
 We use a Wio App to set up sensors on devices. You can download the app for iPhone, in Apple Store, search for "wio link". And for Android phone, in Google Play store, search for "wio".
  
+
 
 1.3 Login to Wio App
 We will use a common event account, where we register all Wio Node boards there. Host instructor will let you know the account and password to login.
