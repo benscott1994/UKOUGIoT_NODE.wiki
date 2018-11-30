@@ -37,6 +37,8 @@ Note that we connect Light Sensor (aka Luminance Sensor) to right-hand size of p
 
 2.2 Connect sensor in Wio App
 In the Wio App, we need to connect Light Sensor (aka Luminance Sensor) and Buzzer (aka Speaker) to reflect exactly how you connected them physically at step 2.1.
+
+![](https://github.com/benscott1994/UKOUGIoT/blob/master/Screen%20Shot%202018-11-30%20at%2014.49.57.png)
  
 This tells Wio server how the device and sensors are connected, so that Wio server can produce corresponding firmware for your Wio Node.
 
@@ -47,6 +49,8 @@ Whenever you change the sensors in Wio App at step 2.2, it will show the button 
 
 2.4 Go to API page
 Using either View API button or menu item to get to API page. Look at the API page details, and you will find various APIs to interact light sensor and buzzer. You can interact with sensors on the board, by using the API calls.
+
+![](https://github.com/benscott1994/UKOUGIoT/blob/master/Picture1e.png)
  
 2.5 Read light sensor data
 Refer the picture diagram at Step 2.4 above, look for luminance API in your Wio App View APIpage and perform a read on light sensor by clicking "GET" button.
@@ -85,6 +89,8 @@ exports.wio_iot = {
   "access_token": "94ef3060fb964724e42c1f3d1c6cd116"
 };
 Please verify location is set to proper Wio server, and change access_token to match with the token in your Wio App. Refer the API page in your Wio App, for example:
+
+![](https://github.com/benscott1994/UKOUGIoT/blob/master/Picture14.png)
 
   
 3.4 Write a Javascript program to make a buzzer sound
