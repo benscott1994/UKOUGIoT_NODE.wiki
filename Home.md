@@ -1,4 +1,4 @@
-There are 4 links on the right section:
+There are 3 links on the right section:
 
 1. Introduction
 
