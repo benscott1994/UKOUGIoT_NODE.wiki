@@ -1,5 +1,8 @@
 1. Preparation
 
+Log in using: tim.graves@oracle.com
+password: aaaaaa
+
 1.1 Get board and sensors
 Host instructor will hand you a kit containing all the parts, check the list of contents. The Wio Node device box should have a "device name" on it, for example, dev-803. (Note: in the video, we used serial number D2D117, we changed it to dev-[Seq#] format, so it is easier to find device).
 
